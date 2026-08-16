@@ -1,0 +1,17 @@
+{
+  "name": "vbench-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Benchmark cosine similarity scoring and report p95 latency.",
+  "author": "C. Sutton",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/scoring.ts && node --experimental-strip-types --check src/bench.ts && node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "bench": "node --experimental-strip-types src/cli.ts"
+  }
+}
